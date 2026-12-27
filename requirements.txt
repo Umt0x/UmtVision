@@ -1,0 +1,9 @@
+mediapipe>=0.10.32,<0.11
+opencv-contrib-python>=4.11,<5
+cv2-enumerate-cameras>=1.2,<2
+PyQt6>=6.8,<7
+moderngl>=5.12,<6
+winrt-runtime>=3
+winrt-Windows.Foundation>=3
+winrt-Windows.Media.Control>=3
+pillow>=10,<14
